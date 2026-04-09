@@ -1,0 +1,5 @@
+#print("seja bem vindos ao desperdicontrol")
+usuario=input("digite seu nome:")
+email=input("digite seu email:")
+senha=input("digie a senha")
+print("você é um usuario da desperdicontrol")
